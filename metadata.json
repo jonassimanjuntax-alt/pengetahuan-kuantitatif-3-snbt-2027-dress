@@ -1,0 +1,6 @@
+{
+  "name": "PENGETAHUAN KUANTITATIF GACOR MISTER JONAS 3",
+  "description": "Aplikasi latihan dan try out interaktif SNBT 2027 Pengetahuan Kuantitatif tingkat HOTS dengan stimulus lengkap, pembahasan formal & kilat, narator suara multibahasa, dan simulasi penilaian IRT 200–800.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
